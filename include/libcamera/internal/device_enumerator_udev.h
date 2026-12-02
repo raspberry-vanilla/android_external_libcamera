@@ -18,6 +18,7 @@
 #include <libcamera/base/class.h>
 
 #include "libcamera/internal/device_enumerator.h"
+#include "libcamera/internal/media_device.h"
 
 struct udev;
 struct udev_device;
