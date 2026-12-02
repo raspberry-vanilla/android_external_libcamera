@@ -11,6 +11,6 @@
 
 namespace libcamera {
 
-const std::string CameraManager::version_("v0.8.0+6559-c4bdc4a1");
+const std::string CameraManager::version_("v0.8.0+6561-9ab10b0f");
 
 } /* namespace libcamera */

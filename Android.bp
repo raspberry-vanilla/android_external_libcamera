@@ -110,7 +110,6 @@ cc_library_shared {
         "meson_generated/src/libcamera/shaders",
         "src/libcamera",
     ],
-    soc_specific: true,
     header_libs: ["libpisp_headers"],
     defaults: ["libcamera-rpi-defaults"],
 }
@@ -132,7 +131,6 @@ cc_library_shared {
         "meson_generated/include",
         "src/libcamera/base",
     ],
-    soc_specific: true,
     defaults: ["libcamera-rpi-defaults"],
 }
 
@@ -166,7 +164,6 @@ cc_library_shared {
         "src/ipa/rpi",
         "src/ipa/rpi/vc4",
     ],
-    soc_specific: true,
     relative_install_path: "libcamera/ipa",
     defaults: ["libcamera-rpi-defaults"],
 }
@@ -316,7 +313,6 @@ cc_library_shared {
         "src/ipa/rpi",
         "src/ipa/rpi/pisp",
     ],
-    soc_specific: true,
     relative_install_path: "libcamera/ipa",
     header_libs: ["libpisp_headers"],
     defaults: ["libcamera-rpi-defaults"],
@@ -364,7 +360,6 @@ cc_library_shared {
         "meson_generated/include/libcamera/ipa",
         "src/android",
     ],
-    soc_specific: true,
     relative_install_path: "hw",
     defaults: ["libcamera-rpi-defaults"],
 }
@@ -405,6 +400,7 @@ cc_defaults {
 
 cc_defaults {
     name: "libcamera-rpi-raw-defaults",
+    vendor: true,
     cflags: ["-include meson_generated/config.h"],
     rtti: true,
 }
